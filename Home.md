@@ -21,6 +21,7 @@ Welcome to the Qt3DTutorial wiki!
     1. Layer, Filter, Order
     1. Render To Texture
     1. Multi-View
+    1. Shadow
 
 1. Interaction
   
