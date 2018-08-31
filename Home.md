@@ -26,3 +26,5 @@ Welcome to the Qt3DTutorial wiki!
 1. Interaction
   
 1. Mix with QtQuick
+
+1. Animation
