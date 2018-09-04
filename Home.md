@@ -18,6 +18,8 @@ Welcome to the Qt3DTutorial wiki!
 1. Particle
     1. Point
     1. Instantiating
+        1. NodeInstantiator
+        1. GeometryRenderer
 
 1. FrameGraph
     1. Layer, Filter, Order
