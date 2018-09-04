@@ -15,7 +15,9 @@ Welcome to the Qt3DTutorial wiki!
 
 1. Custom Material
 
-1. PointRenderer
+1. Particle
+    1. Point
+    1. Instantiating
 
 1. FrameGraph
     1. Layer, Filter, Order
