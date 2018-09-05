@@ -27,7 +27,11 @@ Welcome to the Qt3DTutorial wiki!
     1. Multi-View
     1. Shadow
 
-1. Interaction
+1. Dynamic Functionalities
+    1. Interaction
+    2. Dynamic Object Creation
+        1. Qt.createComponent
+        2. NodeInstantiator
   
 1. Mix with QtQuick
 
